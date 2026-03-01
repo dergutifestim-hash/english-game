@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B2 English Vocabulary Game</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>B2 English Vocabulary Game</h1>
+      <p>Zgjidh përkthimin e saktë në anglisht.</p>
+    </header>
+
+    <section class="status-bar" aria-label="Informacion i lojës">
+      <div><strong>Kategoria:</strong> <span id="category">-</span></div>
+      <div><strong>Pyetja:</strong> <span id="progress">0/0</span></div>
+      <div><strong>Pikët:</strong> <span id="score">0</span></div>
+    </section>
+
+    <section class="card" aria-live="polite">
+      <h2 id="question">Kliko "Fillo lojën" për të nisur!</h2>
+      <div id="choices" class="choices"></div>
+      <div id="feedback" class="feedback hidden"></div>
+      <p id="explanation" class="explanation"></p>
+
+      <div class="actions">
+        <button id="startBtn" class="btn primary" type="button">Fillo lojën</button>
+        <button id="nextBtn" class="btn" type="button" disabled>Pyetja tjetër</button>
+        <button id="restartBtn" class="btn secondary" type="button" disabled>Rinis lojën</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
